@@ -54,16 +54,7 @@ Small worlds, built to see what happens inside them.
 
 ### GitHub Stats
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohn-dev&theme=github" alt="GitHub profile summary"/>
-  <img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=rohn-dev&bg_color=00000000&color=808080&line=808080&point=595959&hide_border=true" width="90%" alt="GitHub activity graph"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/grey?style=for-the-badge&label=Open%20Source&color=6e6e6e" alt="Open Source"/>
-  <img src="https://img.shields.io/badge/grey?style=for-the-badge&label=Building%20in%20Public&color=6e6e6e" alt="Building in Public"/>
-  <img src="https://img.shields.io/badge/grey?style=for-the-badge&label=Always%20Learning&color=6e6e6e" alt="Always Learning"/>
-</p>
+<p align="center"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohn-dev&theme=github" alt="GitHub profile summary"/> <img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=rohn-dev&bg_color=00000000&color=808080&line=808080&point=595959&hide_border=true" width="90%" alt="GitHub activity graph"/> </p> <p align="center"> <img src="https://img.shields.io/badge/Open%20Source-active-6e6e6e?style=for-the-badge" alt="Open Source"/> <img src="https://img.shields.io/badge/Building-in%20public-6e6e6e?style=for-the-badge" alt="Building in Public"/> <img src="https://img.shields.io/badge/Always-learning-6e6e6e?style=for-the-badge" alt="Always Learning"/> </p>
 
 ---
 
