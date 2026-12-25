@@ -4,7 +4,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Python+%7C+SQL+%7C+C;Building+simulations%2C+tools+and+ML+models;Learning+machine+learning+and+RAG+systems;Open+to+AI+internships" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Python+%7C+SQL+%7C+C;Building+simulations%2C+tools+and+ML+models;Building+RAG+pipelines+over+research+papers;Open+to+AI+internships" alt="Typing animation" />
 </a>
 
 <br/>
@@ -25,7 +25,7 @@
 🎓 **Education:** Bachelor of Computer Applications at GEU, 2nd year, **CGPA 9.2** (graduating 2028)<br/>
 📍 **Based in:** Dehradun, Uttarakhand, India<br/>
 🎯 **Looking for:** AI intern roles<br/>
-🌱 **Currently:** learning new libraries and building a personal RAG pipeline
+🌱 **Currently:** evaluating and improving a RAG pipeline over arXiv research papers
 
 </td>
 </tr>
@@ -51,6 +51,13 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge)
 
+**RAG and LLMs**
+
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-3B6EA5?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-4B8BBE?style=for-the-badge)
+
 **Other**
 
 ![Pygame](https://img.shields.io/badge/Pygame-2E7D32?style=for-the-badge)
@@ -66,6 +73,22 @@
 <table>
 <tr>
 <td colspan="2" valign="top">
+
+### 🔎 [AI Research RAG](https://github.com/rohn-dev/AI_research_RAG)
+**Question answering over research papers** · `Python` `Chroma` `Sentence Transformers` `Ollama`
+
+A retrieval-augmented generation assistant that answers questions about 485 arXiv papers on RAG, and cites where each answer came from. It runs fully on a local machine with no API key.
+
+- Automated collector that downloads papers and saves their metadata from the arXiv API
+- PDF text extraction by page, then section-aware chunking (about 16,700 chunks) that keeps title, year, page and section on every chunk
+- Semantic search with local embeddings stored in a persistent Chroma vector store, with year and section filters and a cap on chunks per paper
+- Answers written by a local LLM through Ollama, grounded only in the retrieved passages, with numbered citations and source links
+- Next: a test set of questions to measure retrieval and compare chunk sizes, reranking and hybrid search
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌿 [Tropic](https://github.com/rohn-dev/tropic)
 **Ecosystem simulation** · `Python` `Pygame`
@@ -93,7 +116,7 @@ A simpler, GitHub-like version control system.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🚢 Titanic Survival Classifier
 **Machine learning** · `Pandas` `scikit-learn`
